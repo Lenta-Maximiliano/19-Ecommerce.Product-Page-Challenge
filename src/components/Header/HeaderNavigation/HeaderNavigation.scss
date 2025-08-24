@@ -1,0 +1,22 @@
+.header{
+  &__navigation {
+    width: 175px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    @media (min-width: 1115px) {
+      width: 590px;
+    }
+  }
+  &__menu{
+    @media (min-width: 1115px) {
+      display: none;
+    }
+  }
+  &__menu:hover {
+    cursor: pointer;
+  }
+}
+
+

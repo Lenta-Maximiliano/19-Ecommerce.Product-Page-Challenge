@@ -1,0 +1,42 @@
+.header{
+  &__cart-avatar {
+    display: flex;
+    align-items: center;
+    width: 70px;
+    justify-content: space-between;
+    @media (min-width: 1115px) {
+      width: 125px;
+    }
+  }
+  &__cart{
+    position: relative;
+    &:hover {
+      cursor: pointer;
+    }
+    &--notification {
+      // display: none;
+      background-color: hsl(26, 100%, 55%);
+      width: 15px;
+      height: 12px;
+      border-radius: 16px;
+      position: absolute;
+      top: -2px;
+      right: -5px;
+      font-size: 0.6em;
+      text-align: center;
+      color: hsl(0, 0%, 100%);
+    }
+  }
+  &__avatar {
+    width: 24px;
+    @media (min-width: 1115px) {
+      width: 48px;
+    }
+    &:hover {
+      cursor: pointer;
+      border: 2px solid hsl(26, 100%, 55%);
+      border-radius: 50%;
+    }
+  }
+  
+}

@@ -1,0 +1,30 @@
+@use '../../../styles/mixins';
+
+.modal-navbar {
+  background-color: hsl(0, 0%, 100%);
+  width: 250px;
+  height: 100%;
+  padding: 28px 24px;
+  display: block;
+  &__background {
+    @include mixins.background-modal;
+    position: absolute;
+  }
+  &__items {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 200px;
+    list-style: none;
+    margin-top: 50px;
+  }
+  &__link {
+    text-decoration: none;
+    color: hsl(220, 13%, 13%);
+    font-weight: 700;
+    font-size: 1.1em;
+  }
+  &__close-icon {
+    cursor: pointer;
+  }
+}

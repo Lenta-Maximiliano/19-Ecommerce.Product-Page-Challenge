@@ -1,0 +1,30 @@
+@use '../../styles/mixins';
+
+.gallery{
+  @media (min-width: 1115px) {
+    width: 446px;
+  }
+  &__image-container {
+    height: 300px;
+    width: 100%;
+    position: relative;
+    background-position-y: -35px;
+    background-size: cover;
+    &:hover {
+      cursor: pointer;
+    }
+    @media (min-width: 1115px) {
+      border-radius: 16px;
+      height: 446px;
+      margin-bottom: 32px;
+      background-position-y: 0;
+    }
+  }
+  &__previous {
+    @include mixins.Btn-Prev-Next(100px, 15px, none);
+
+  }
+  &__next {
+   @include mixins.Btn-Prev-Next(100px, 320px, none);
+  }
+}

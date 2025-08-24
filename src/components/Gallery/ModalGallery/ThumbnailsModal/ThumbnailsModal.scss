@@ -1,0 +1,13 @@
+@use '../../../../styles/mixins';
+
+.modal-gallery{
+  &__thumbnails {
+    display: flex;
+    justify-content: space-between;
+    width: 450px;
+    margin: auto;
+  }
+  &__thumbnail {
+    @include mixins.thumbnails;
+  }
+}

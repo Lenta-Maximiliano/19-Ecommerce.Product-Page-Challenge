@@ -1,0 +1,35 @@
+@use '../../../styles/mixins';
+
+.modal-gallery {
+  width: 550px;
+  &__background {
+    @include mixins.background-modal;
+    position: fixed;
+    place-content: center;
+    display: grid;
+  }
+  &__close-container {
+    height: 30px;
+    text-align: right;
+  }
+  &__close {
+    width: 16px;
+    &:hover {
+      cursor: pointer;
+      content: url("./images/icon-close-orange.svg");
+    }
+  }
+  &__image-container {
+    height: 446px;
+    background-size: cover;
+    border-radius: 16px;
+    margin-bottom: 32px;
+    position: relative;
+  }
+  &__previous {
+    @include mixins.Btn-Prev-Next(190px, -15px, block);
+  }
+  &__next {
+    @include mixins.Btn-Prev-Next(190px, 520px, block);
+  }
+}

@@ -1,0 +1,23 @@
+.navbar {
+  display: none;
+  width: 400px;
+  @media (min-width: 1115px) {
+    display: block;
+  }
+  &__items {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: 100%;
+  }
+  &__link {
+    text-decoration: none;
+    color: hsl(219, 9%, 45%);
+    display: block;
+    height: 112px;
+    padding-top: 42px;
+    &:hover{
+      border-bottom: 4px solid hsl(26, 100%, 55%);
+    }
+  }
+}
